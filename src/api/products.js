@@ -1,0 +1,122 @@
+import peony from "../assets/peony.webp";
+import tulip from "../assets/tulip.webp";
+import rose from "../assets/rose.webp";
+import ivory from "../assets/ivory.webp";
+import lilac from "../assets/lilac.webp";
+import sun from "../assets/sun.webp";
+import pink from "../assets/pink.webp";
+import mix from "../assets/mix.webp";
+const rows = [
+  [
+    "1",
+    "Облако нежности",
+    "Пионы",
+    4200,
+    true,
+    4.9,
+    peony,
+    "Букет розовых пионов в светлой упаковке с лентой.",
+    "Нежный акцент",
+  ],
+  [
+    "2",
+    "Розовое утро",
+    "Тюльпаны",
+    2400,
+    true,
+    4.8,
+    tulip,
+    "Нежно-розовые тюльпаны в сиреневой упаковке.",
+    "Любимый букет",
+  ],
+  [
+    "3",
+    "Тёплые слова",
+    "Розы",
+    3600,
+    true,
+    4.9,
+    rose,
+    "Розовые кустовые розы в серо-зелёной упаковке.",
+    "Классика",
+  ],
+  [
+    "4",
+    "Тихий свет",
+    "Розы",
+    3900,
+    true,
+    4.8,
+    ivory,
+    "Белые розы в контрастной серой упаковке.",
+    "Светлая палитра",
+  ],
+  [
+    "5",
+    "Лиловый вечер",
+    "Сборные",
+    4600,
+    true,
+    4.9,
+    lilac,
+    "Сборный букет в сиренево-белой гамме с хризантемами и розами.",
+    "Авторский букет",
+  ],
+  [
+    "6",
+    "Солнечный день",
+    "Сборные",
+    2800,
+    true,
+    4.7,
+    sun,
+    "Яркий букет из жёлтых, красных и оранжевых гербер с лентой.",
+    "Тёплая палитра",
+  ],
+  [
+    "7",
+    "Весна внутри",
+    "Тюльпаны",
+    3200,
+    false,
+    4.8,
+    pink,
+    "Пышный букет нежно-розовых тюльпанов. Временно нет в наличии.",
+    "Сезонный",
+  ],
+  [
+    "8",
+    "Маленькая радость",
+    "Сборные",
+    1900,
+    true,
+    4.7,
+    mix,
+    "Светлый букет с белыми хризантемами, хлопком и эвкалиптом.",
+    "До 2 000 ₽",
+  ],
+];
+export const products = rows.map(
+  ([
+    id,
+    title,
+    category,
+    price,
+    inStock,
+    rating,
+    image,
+    description,
+    label,
+  ]) => ({
+    id,
+    title,
+    category,
+    price,
+    inStock,
+    rating,
+    image,
+    description,
+    label,
+  }),
+);
+export const categories = [...new Set(products.map((p) => p.category))];
